@@ -1,0 +1,60 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+}
+
+h1 {
+    color: #333;
+}
+
+form {
+    max-width: 300px;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin: 4px 0 12px 0;
+    box-sizing: border-box;
+}
+
+button {
+    padding: 10px 15px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+#message {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+button {
+    padding: 10px 15px;
+    background-color: #007bff;
+    color: white;
+
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Botão "Cadastre-se" pode ser menor ou diferente se quiser */
+#registerBtn {
+    background-color: #28a745;
+}
+
+#registerBtn:hover {
+    background-color: #218838;
+}
